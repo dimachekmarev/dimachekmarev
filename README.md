@@ -1,27 +1,33 @@
-# Привет, я Дмитрий Чекмарев 👋
-Founder at **Smart Agent AI**
+# Dmitry Chekmarev
+### Founder, Smart Agent AI
 
-Я строю AI-автоматизации для малого и среднего бизнеса: от карты процессов до рабочих агентных систем в проде.
+I build **AI automation systems for SMB** — practical agent workflows that reduce routine, improve response speed, and keep humans in control of critical decisions.
 
-## Чем занимаюсь
-- AI-агенты для бизнес-процессов (продажи, контент, поддержка)
-- Автоматизация на Linux + Hermes Agent + Telegram
-- Build in public: делюсь архитектурой, кодом и выводами
+## What I do
+- Design and deploy agent-based business automations
+- Build content and operations pipelines with human-in-the-loop controls
+- Share architecture notes, real constraints, and implementation patterns in public
 
-## Сейчас строю
-- Контент-конвейер: voice → draft → QA → publish
-- Шаблоны агентных пайплайнов для SMB
-- Библиотеку практик human-in-the-loop
+## Current focus (Build in Public)
+- AI agent workflows for sales, support, and content operations
+- Reusable templates for SMB automation pipelines
+- Practical playbooks for safe AI adoption in small teams
 
-## Публичные материалы
-- Кейсы автоматизации (с ограничениями и метриками)
-- Практические snippets и шаблоны
-- Архитектурные заметки
+## Core principles
+- **Systems over hype**
+- **Evidence over promises**
+- **Humans over blind autonomy**
 
-## Связь
-- Telegram: https://t.me/Smart_agentAi
-- Личный контакт: https://t.me/Dmitry_uforma
+## Featured tracks on this profile
+- **Architecture Notes** — how agent systems are structured
+- **Automation Cases** — real business process examples
+- **Reusable Templates** — ready-to-adapt workflow components
+- **Founder Log** — what worked, what broke, what improved
+
+## Connect
+- Telegram Channel: https://t.me/Smart_agentAi
+- Direct Contact: https://t.me/Dmitry_uforma
 
 ---
 
-> Мой принцип: AI не заменяет людей, AI убирает рутину и ускоряет решения.
+> AI should not replace people. It should remove routine and accelerate better decisions.
